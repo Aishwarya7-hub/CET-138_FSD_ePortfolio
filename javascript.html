@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topbar">Aishwarya Dhakal – ePortfolio</div>
+  
+<div class="sidebar">
+  <a href="index.html">Home</a>
+  <a href="fullstack.html">Full Stack Development</a>
+  <a href="html.html">HTML</a>
+  <a href="css.html">CSS</a>
+  <a href="bootstrap.html">Bootstrap</a>
+  <a href="javascript.html">JavaScript</a>
+</div>
+
+  <div class="content">
+    <h1>JavaScript</h1>
+    
+    <p>JavaScript (js) is a lightweight object-oriented programming language, which is used by several websites for scripting the webpages. It is an interpreted, full-fledged programming language that enables dynamic interactivity on websites when applied to an HTML document.It supports both client-side and server-side development, and integrates seamlessly with HTML, CSS, and a rich standard library. </p>
+
+    <p> JavaScript brings life to web pages by making them interactive. Using JavaScript, users can build modern web applications to interact directly without reloading the page every time. All popular web browsers support JavaScript as they provide built-in execution environments. </p>
+
+    <h3>Adding JavaScript to HTML</h3>
+    <p>There are typically three ways to add JavaScript to a web page.</p>
+    
+    <h5>1.Embedding the JavaScript Code</h5>
+    <p>We can embed the JavaScript code directly within your web pages by placing it between the &lt;SCRIPT> and &lt;/SCRIPT> tags.</p>
+
+    <img src="Internaljs.png" alt="Internal JavaScript" width="500" height="300">
+
+    <h5>2.Placing the JavaScript code inline</h5>
+    <p>This method involves adding JavaScript directly within HTML attributes (e.g., onclick, onload, on mouseover, etc.)</p>
+
+        <img src="Inlinejs.png" alt="Internal JavaScript" width="500" height="210">
+
+    <h5>3.Calling an external JavaScript File</h5>
+    <p>We can also place JavaScript code into a separate file with a .js extension and then call that file in your document through the src attribute of the &lt;script> tag like this: </p>
+        <img src="Externaljs.png" alt="Internal JavaScript" width="500" height="250">
+
+<h3>Working Example</h3>
+
+<div class="code-box">
+&lt;script&gt;<br>
+function sayHello() {<br>
+&nbsp;&nbsp;alert("Hello, welcome to my portfolio!");<br>
+}<br>
+&lt;/script&gt;<br><br>
+
+&lt;button onclick="sayHello()"&gt;Click Me&lt;/button&gt;<br>
+&lt;p id="demo"&gt;&lt;/p&gt;<br>
+&lt;button onmouseover="document.getElementById('demo').innerHTML='Hello JavaScript!'"&gt;<br>
+&nbsp;&nbsp;Hover Me&lt;/button&gt;
+  </div>
+
+  <div class="output-box">
+    <script>
+      function sayHello() {
+        alert("Hello, welcome to my portfolio!");
+      }
+    </script>
+
+    <button onclick="sayHello()">Click Me</button>
+    <p id="demo"></p>
+    <button onmouseover="document.getElementById('demo').innerHTML='Hello JavaScript!'">
+      Hover Me
+    </button>
+  </div>
+
+<a href="try_js.html"><button class="try-btn">Try It Yourself</button></a>
+
+
+  </div>
+  <footer>© 2025 Aishwarya Dhakal</footer>
+</body>
+</html>

@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topbar">Aishwarya Dhakal – ePortfolio</div>
+  
+<div class="sidebar">
+  <a href="index.html">Home</a>
+  <a href="fullstack.html">Full Stack Development</a>
+  <a href="html.html">HTML</a>
+  <a href="css.html">CSS</a>
+  <a href="bootstrap.html">Bootstrap</a>
+  <a href="javascript.html">JavaScript</a>
+</div>
+
+  <div class="content">
+    <h1>CSS</h1>
+    
+<p>CSS stands for Cascading Style Sheets used for specifying the presentation and styling of a HTML document. CSS consists of various styles, which define how to display HTML elements so as to make the design of the Website dynamic and attractive.</p>
+
+<p>Styles are normally stored in Styles Sheets. These styles were added to HTML 4.0 to solve a problem because every tag cannot design the Website is a very fascinating way.</p>
+
+<p>CSS styles can be in various forms:</p>
+<ol type="i">
+  <li>Inline CSS</li>
+  <li>Internal or Embedded CSS</li>
+  <li>External CSS</li>
+</ol>
+
+  <table>
+
+    <tr>
+      <th>CSS Type</th>
+      <th>Description</th>
+      <th>Example</th>
+    </tr>
+    
+    <!-- Inline CSS -->
+    <tr>
+      <td>Inline CSS</td>
+      <td>Applied directly inside an HTML element using the 'style' attribute.</td>
+      <td>
+        <pre><code>&lt;p style="color:red; margin-left:20px;"&gt;
+  This is a paragraph
+&lt;/p&gt;</code></pre>
+      </td>
+    </tr>
+
+    <!-- Internal CSS -->
+    <tr>
+      <td>Internal CSS</td>
+      <td>Written inside the tag in the &lt;head&gt; section of the HTML file.</td>
+      <td>
+        <pre><code>&lt;head&gt;
+  &lt;style&gt;
+    p {
+      color: blue;
+      margin-left: 20px;
+    }
+  &lt;/style&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+  &lt;p&gt;This is a paragraph&lt;/p&gt;
+&lt;/body&gt;</code></pre>
+      </td>
+    </tr>
+
+    <!-- External CSS -->
+    <tr>
+      <td>External CSS</td>
+      <td>Stored in a separate .css file and linked using &lt;link&gt; in the HTML file.</td>
+      <td>
+        <pre><code>&lt;head&gt;
+  &lt;link rel="stylesheet" href="styles.css"&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+  &lt;p&gt;This is a paragraph&lt;/p&gt;
+&lt;/body&gt;
+
+/* styles.css file */
+p {
+  color: green;
+  margin-left: 20px;
+}</code></pre>
+      </td>
+    </tr>
+  </table>
+
+  <h3>Working Example</h3>
+<div class="code-box">
+&lt;style&gt;<br>
+  h1 { color: blue; }<br>
+  p { font-size: 18px; }<br>
+&lt;/style&gt;<br>
+&lt;h1&gt;Styled Heading&lt;/h1&gt;<br>
+&lt;p&gt;This is styled text.&lt;/p&gt;
+    </div>
+    <div class="output-box">
+      <h1 style="color:blue;">Styled Heading</h1>
+      <p style="font-size:18px;">This is styled text.</p>
+    </div>
+
+<a href="try_css.html"><button class="try-btn">Try It Yourself</button></a>
+
+  </div>
+  <footer>© 2025 Aishwarya Dhakal</footer>
+</body>
+</html>
